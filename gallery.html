@@ -13,25 +13,29 @@
   <main id="main-content">
     <header class="page-hero compact">
       <div class="container">
-        <p class="eyebrow">Moments to remember</p>
         <h1>Memory gallery.</h1>
         <p class="lede">A personal collection of landscapes, city scenes, and quiet travel moments. Select any image to enlarge it.</p>
       </div>
     </header>
     <section class="section" aria-label="Memory photo grid">
       <div class="container gallery-grid">
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-01.jpg" alt="A broad green city park framed by trees and a distant skyline" width="2560" height="1545" loading="lazy"></button>
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-02.jpg" alt="Turquoise sea with small fishing boats and distant island silhouettes" width="2560" height="1439" loading="lazy"></button>
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-03.jpg" alt="A farmer walking through a bright green rice field beneath a forested mountain" width="1439" height="2560" loading="lazy"></button>
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-04.jpg" alt="A white lotus-shaped city landmark surrounded by high-rise buildings" width="2560" height="1927" loading="lazy"></button>
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-05.jpg" alt="A flock of pink flamingos standing in a reflective pond" width="1927" height="2560" loading="lazy"></button>
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-06.jpg" alt="A coastal skyline beneath a mountain, viewed beside a silhouetted person" width="2560" height="1439" loading="lazy"></button>
-        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-07.jpg" alt="A passenger silhouetted beside a window looking out toward the sea" width="1440" height="2560" loading="lazy"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-01.jpg" alt="A broad green city park framed by trees and a distant skyline" width="2560" height="1545" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-02.jpg" alt="Turquoise sea with small fishing boats and distant island silhouettes" width="2560" height="1439" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-03.jpg" alt="A farmer walking through a bright green rice field beneath a forested mountain" width="1439" height="2560" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-04.jpg" alt="A white lotus-shaped city landmark surrounded by high-rise buildings" width="2560" height="1927" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-05.jpg" alt="A flock of pink flamingos standing in a reflective pond" width="1927" height="2560" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-06.jpg" alt="A coastal skyline beneath a mountain, viewed beside a silhouetted person" width="2560" height="1439" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-07.jpg" alt="A passenger silhouetted beside a window looking out toward the sea" width="1440" height="2560" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-08.jpg" alt="A straight village road crossing green rice fields toward forested mountains" width="960" height="1280" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-09.jpg" alt="A stone monument surrounded by red flags beneath a dramatic cloudy sky" width="1280" height="854" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-10.jpg" alt="A lone swimmer in calm blue water with an island and ships on the horizon" width="1024" height="1280" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-11.jpg" alt="A person walking along the shoreline at sunset with mountains in the distance" width="1102" height="1280" loading="lazy" decoding="async"></button>
+        <button class="gallery-item" type="button"><img src="assets/images/gallery/memory-12.jpg" alt="A black-and-white geometric view of apartment windows and metal balcony frames" width="1927" height="2560" loading="lazy" decoding="async"></button>
       </div>
     </section>
-    <dialog class="lightbox" id="gallery-lightbox" aria-labelledby="lightbox-caption">
-      <img id="lightbox-image" src="" alt="">
-      <div class="lightbox-bar"><p id="lightbox-caption"></p><button class="lightbox-close" type="button">Close <span aria-hidden="true">×</span></button></div>
+    <dialog class="lightbox" id="gallery-lightbox" aria-label="Enlarged gallery image">
+      <img id="lightbox-image" src="" alt="" decoding="async">
+      <button class="lightbox-close" type="button" aria-label="Close enlarged image"><span aria-hidden="true">×</span></button>
     </dialog>
   </main>
   <footer id="site-footer"></footer>

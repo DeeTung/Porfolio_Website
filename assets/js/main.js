@@ -72,14 +72,12 @@ document.addEventListener("keydown", (event) => {
 
 const dialog = document.querySelector("#gallery-lightbox");
 const lightboxImage = document.querySelector("#lightbox-image");
-const lightboxCaption = document.querySelector("#lightbox-caption");
 
 document.querySelectorAll(".gallery-item").forEach((item) => {
   item.addEventListener("click", () => {
     const image = item.querySelector("img");
     lightboxImage.src = item.dataset.full || image.src;
     lightboxImage.alt = image.alt;
-    lightboxCaption.textContent = item.dataset.caption || image.alt;
     dialog?.showModal();
   });
 });
